@@ -122,7 +122,7 @@ export default function Page() {
             {/* Icons row */}
             <div className="mt-10 flex justify-center">
               <Image
-                src="/icons.png"
+                src="/Icons.png"
                 alt="Tech icons"
                 width={1000}
                 height={120}
